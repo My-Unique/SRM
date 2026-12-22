@@ -13,8 +13,8 @@
       <div class="brand-content">
         <!-- 品牌行 -->
         <div class="brand-row">
-          <img :src="logo" alt="后台管理端" class="brand-logo">
-          <span class="brand-name">后台管理端</span>
+          <img :src="logo" alt="智能SRM采购系统" class="brand-logo">
+          <span class="brand-name">智能SRM采购系统</span>
         </div>
 
         <!-- 品牌标语 -->
